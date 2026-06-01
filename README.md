@@ -62,20 +62,12 @@ Career selection can be challenging for students and professionals. This project
 ## 📂 Project Structure
 
 ```text
-Career-Recommender-AI-Chatbot/
+Career-Recommender-AI/
 │
-├── static/
-│   ├── css/
-│   ├── js/
-│
+
 ├── templates/
 │   ├── index.html
-│   ├── chatbot.html
-│
-├── models/
-│   ├── trained_model.pkl
 │
 ├── app.py
 ├── requirements.txt
 ├── README.md
-└── dataset/
