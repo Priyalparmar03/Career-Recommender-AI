@@ -17,8 +17,8 @@ app.secret_key = 'dummy_key_for_dev_only'
 # -------------------------------
 # API Keys
 # -------------------------------
-SERP_API_KEY = "e77f4c05a867cc5ef39855ee77448e2bb35572a8c95921631f0e43007b1a9526"  # 🔑 Replace with your real key
-GOOGLE_LLM_API_KEY = "AIzaSyD1fBfUSEYZG2Y4T5_sW3jj4xVN2A-I78E"
+SERP_API_KEY = "APT_KEY"  # 🔑 Replace with your real key
+GOOGLE_LLM_API_KEY = "API_KEY"
 
 # -------------------------------
 # Initialize Google Gemini Model
